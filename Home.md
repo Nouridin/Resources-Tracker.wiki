@@ -4,13 +4,13 @@ This wiki provides detailed documentation for the ResourcesTracker plugin. Wheth
 
 ## Navigation
 
-*   **[Commands](https://github.com/YOUR_USERNAME/ResourcesTracker/wiki/Commands)**
+*   **[Commands](https://github.com/Nouridin/ResourcesTracker/wiki/Commands)**
     *   A complete guide to all commands and their arguments.
 
-*   **[Configuration](https://github.com/YOUR_USERNAME/ResourcesTracker/wiki/Configuration)**
+*   **[Configuration](https://github.com/Nouridin/ResourcesTracker/wiki/Configuration)**
     *   A detailed explanation of every option in the `config.yml` file.
 
-*   **[Permissions](https://github.com/YOUR_USERNAME/ResourcesTracker/wiki/Permissions)**
+*   **[Permissions](https://github.com/Nouridin/ResourcesTracker/wiki/Permissions)**
     *   A list of all permission nodes and what they do.
 
 ## Quick Start
